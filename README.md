@@ -125,7 +125,7 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for open issue
 ## Contributors
 
 <a href="https://github.com/rohan-shridhar/gridcraft/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=rohan-shridhar/gridcraft" />
+  <img src="https://contrib.rocks/image?repo=rohan-shridhar/ciphex" />
 </a>
 
 ---
