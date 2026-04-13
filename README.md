@@ -122,6 +122,13 @@ Characters outside this range (e.g. emojis, unicode accents) are **not supported
 Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for open issues, good first tasks, and the contribution workflow.
 
 ---
+## Contributors
+
+<a href="https://github.com/rohan-shridhar/gridcraft/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=rohan-shridhar/gridcraft" />
+</a>
+
+---
 
 ## License
 
